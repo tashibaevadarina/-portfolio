@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Darina Kabytayeva — AI in Construction Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top navigation -->
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="logo">DARINA KABYTAYEVA</div>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#works">Works</a></li>
+        <a href="#projects">Projects</a>
+        <a href="#weekly">Weekly Articles</a>
+        <a href="#book">Book Review</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="top-cta" href="#contact">Work with me</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="shell hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">PORTFOLIO</p>
+          <h1>Transforming construction workflows through precision, structure, and AI-driven insights</h1>
+          <p class="hero-lead">
+            Master’s student in Construction Management at ASU with hands-on engineering experience, specializing in documentation accuracy, workflow optimization, and practical applications of AI to improve project planning, quality, and decision-making.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn">View AI Projects</a>
+            <a href="#weekly" class="btn ghost">Weekly Articles</a>
+          </div>
+        </div>
+
+<figure class="hero-media">
+  <img class="hero-main"
+       src="https://uploads.onecompiler.io/4426haznz/4426h4by9/darina-photo.jpg.jpeg"
+       alt="Darina Kabytayeva, AI in Construction"
+       style="object-fit: cover; width: 100%; height: 100%; border-radius: 12px; object-position: center;">
+</figure>
+
+
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+<section class="section section-split" id="about">
+  <div class="shell split-grid">
+    <div>
+      <p class="eyebrow">ABOUT ME</p>
+      <h2>Hi, I’m Darina Kabytayeva. </h2>
+      <p>
+        I am an engineer by training and now a Master’s student in Construction Management at
+        Arizona State University. My experience spans design review, site coordination, vendor
+        management, and project documentation in both Kazakhstan and the U.S.
+      </p>
+      <p>
+        I am especially interested in how AI and digital tools can make construction workflows
+        clearer, safer, and more predictable for project teams — from RFIs and submittals to
+        schedules and owner updates.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>What I’m known for</h3>
+      <ul class="bullets">
+        <li>Accurate, compliant project documentation</li>
+        <li>Reducing errors through structured data and Excel workflows</li>
+        <li>Improving timelines through vendor coordination and scheduling</li>
+        <li>Ensuring quality via inspections, defect tracking, and compliance checks</li>
+        <li>Cross-team collaboration to resolve technical issues</li>
+        <li>BOQs, cost estimates, and resource plans that stay on budget and on schedule</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- NEW EDUCATION & EXPERIENCE BLOCK -->
+  <div class="shell about-rows">
+    <!-- Education row -->
+    <div class="about-row">
+      <div class="about-row-label">
+        <h3>Education</h3>
+      </div>
+      <div class="about-row-content">
+        <button class="about-accordion-btn">
+          Arizona State University — Tempe, AZ
+        </button>
+        <div class="about-accordion-content no-bullets">
+          <p>
+            <strong>Master of Construction Management and Technology</strong><br>
+            Expected December 2026
+          </p>
+        </div>
+
+        <button class="about-accordion-btn">
+          Kazakh Leading Academy of Architecture and Civil Engineering — Almaty, Kazakhstan
+        </button>
+        <div class="about-accordion-content no-bullets">
+          <p>
+            <strong>B.Sc. in Civil Engineering (Calculation &amp; Design of Buildings and Structures)</strong><br>
+            May 2016
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Professional Experience row -->
+<!-- PROFESSIONAL EXPERIENCE -->
+<div class="about-row">
+  <h3>Professional Experience</h3>
+
+  <div class="about-row-content">
+
+    <!-- Job 1 -->
+    <button class="about-accordion-btn">
+      Activities Assistant — Global Launch, Arizona State University | Tempe, AZ | Apr 2025 – Present
+    </button>
+    <div class="about-accordion-content">
+      <ul>
+        <li>Organized and facilitated 30+ cultural, educational, and social programs, engaging over 300 international students in immersive English-practice environments.</li>
+        <li>Coordinated logistics for workshops, excursions, and conversation clubs to ensure smooth and professional event delivery.</li>
+        <li>Fostered an inclusive, supportive environment that encouraged participation and cross-cultural exchange.</li>
+      </ul>
+    </div>
+
+    <!-- Job 2 -->
+    <button class="about-accordion-btn">
+      Construction Project Engineer — ASG Project | Almaty, Kazakhstan | Feb 2021 – Sep 2024
+    </button>
+    <div class="about-accordion-content">
+      <ul>
+        <li>Prepared, reviewed, and maintained technical and production documentation with 100% compliance to design and regulatory requirements.</li>
+        <li>Reduced error rates and rework by 10% through optimized Excel workflows.</li>
+        <li>Shortened the project timeline by 20 days through effective vendor negotiation.</li>
+        <li>Optimized work schedules and resource plans across 4+ concurrent work packages, reducing idle time by 15%.</li>
+        <li>Produced BOQs and monitored material usage to maintain budget discipline and minimize variances.</li>
+        <li>Communicated with designers, subcontractors, and suppliers to resolve technical issues and support project delivery.</li>
+      </ul>
+    </div>
+
+    <!-- Job 3 -->
+    <button class="about-accordion-btn">
+      Construction Project Engineer — Kurylista Expertise | Almaty, Kazakhstan | May 2017 – Feb 2021
+    </button>
+    <div class="about-accordion-content">
+      <ul>
+        <li>Supported on-site structural inspections, increasing first-pass acceptance by 20% through digital inspection logs and efficient defect closeouts.</li>
+        <li>Assisted engineers in technical inspections of structures and engineering systems.</li>
+        <li>Collected, organized, and maintained technical documentation, compliance records, and inspection reports.</li>
+        <li>Recorded defects and nonconformities; assisted in preparing corrective action reports.</li>
+        <li>Coordinated with contractors and suppliers regarding technical requirements and corrective measures.</li>
+      </ul>
+    </div>
+
+    <!-- Job 4 -->
+    <button class="about-accordion-btn">
+      Cost Estimate Engineer — TRS Engineering | Almaty, Kazakhstan | Apr 2017 – May 2017
+    </button>
+    <div class="about-accordion-content">
+      <ul>
+        <li>Developed cost estimates and material takeoffs for 10+ residential and commercial projects.</li>
+        <li>Assisted in preparing design documentation and construction solutions.</li>
+      </ul>
+    </div>
+
+    <!-- Job 5 -->
+    <button class="about-accordion-btn">
+      Structural Design Engineer — KarkasBuild | Almaty, Kazakhstan | Nov 2016 – Feb 2017
+    </button>
+    <div class="about-accordion-content">
+      <ul>
+        <li>Self-taught and applied VERTEX BD (BIM) for steel and wood framing in residential building design.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+  </div>
+</section>
+
+    </section>
+
+
+    <!-- WORKS -->
+    <section class="section" id="works">
+      <div class="shell">
+        <p class="eyebrow">WORKS</p>
+        <h2>Works</h2>
+
+<article class="card work-card">
+  <a href="heavy-construction-estimating.html" class="work-card-inner">
+            <img
+              class="work-image"
+              src="https://uploads.onecompiler.io/4426haznz/4426h4by9/Screenshot%202025-11-30%20161919.png"
+              alt="I-10B San Pedro River Bridge Replacement"
+            >
+
+            <div class="work-text">
+              <h3 class="work-title">
+                Heavy Construction Estimating — I-10B San Pedro River Bridge Replacement
+              </h3>
+              <p class="work-subtitle">
+                Arizona Department of Transportation · Project No. H845101C
+              </p>
+              <p class="work-excerpt">
+                This project focused on developing a complete bid package for the I-10B San Pedro
+                River Bridge Replacement, a real ADOT bridge project with a programmed budget
+                of $7,100,000.
+              </p>
+              <span class="work-link">Click to view full project →</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+
+
+
+    <!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="shell">
+    <p class="eyebrow">COURSEWORK PROJECTS</p>
+    <h2>AI in Construction Projects</h2>
+    <p class="section-lead">
+      Core deliverables from the AI in Construction course.
+    </p>
+
+    <div class="projects-grid">
+      <!-- Evaluating LLMs -->
+      <details class="card project-card">
+        <summary>Evaluating LLMs</summary>
+        <div class="project-body">
+          <p>
+            Testing construction-related prompts of varying complexity—from basic
+            to advanced—across multiple LLMs, including Claude, Gemini, ChatGPT,
+            and Grok. This project analyzes how prompt design and context
+            influence AI performance in construction tasks.
+          </p>
+          <p class="project-links">
+            <a href="https://drive.google.com/file/d/1EvDaOrJfNe532_ObjGTVtH6S2VIK_GTg/view?usp=drive_link"
+               target="_blank" rel="noopener">Report</a>
+            <a href="https://docs.google.com/presentation/d/19aIiRsXwOd-DxahntgnX0PouogrgiM31/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true"
+               target="_blank" rel="noopener">Presentation</a>
+          </p>
+        </div>
+      </details>
+
+      <!-- Custom GPT Creation -->
+      <details class="card project-card">
+        <summary>Custom GPT Creation</summary>
+        <div class="project-body">
+          <p>
+            Creation of a custom GPT tailored for a specific construction use case:
+            an assistant that helps professionals generate clear, structured, and
+            professional RFIs from simple user inputs.
+          </p>
+          <p class="project-links">
+            <a href="https://drive.google.com/file/d/1Jx1-328sEml3hN3TPTV9V4aALoqdWQmV/view?usp=drive_link"
+               target="_blank" rel="noopener">GPT report</a>
+            <a href="https://chatgpt.com/g/g-68bc83d433a88191aceab4967c03c4f8-rfi-writing-assistant"
+               target="_blank" rel="noopener">Open GPT</a>
+          </p>
+        </div>
+      </details>
+
+      <!-- AI Tools in Construction -->
+      <details class="card project-card">
+        <summary>AI Tools in Construction</summary>
+        <div class="project-body">
+          <p>
+            Exploring emerging AI tools in tendering, procurement, and
+            life-cycle management. The project examines applications, benefits,
+            limitations, and the potential industry impact of these technologies.
+          </p>
+          <p class="project-links">
+            <a href="https://drive.google.com/file/d/10YMYzyOFNV8xgojGsOmIO3lbRrMb-2rz/view?usp=drive_link"
+               target="_blank" rel="noopener">Report</a>
+            <a href="https://docs.google.com/presentation/d/1qkAplo5bLNE7YMlx13OI36ljgSrelEF4/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true"
+               target="_blank" rel="noopener">Presentation</a>
+          </p>
+        </div>
+      </details>
+
+      <!-- Drafting a Proposal and Summarizing an RFP Using AI -->
+      <details class="card project-card">
+        <summary>Drafting a Proposal and Summarizing an RFP Using AI</summary>
+        <div class="project-body">
+          <p>
+            Drafting a project proposal based on a real RFP and comparing it with
+            a reference proposal. Both versions use the same RFP, which makes it
+            possible to evaluate where AI excels in proposal structure and clarity
+            and where human refinement is still required.
+          </p>
+          <p class="project-links">
+            <a href="https://docs.google.com/document/d/1zVOp5y7_wCT4ehoapngS9fsCF1vbWEu1/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true"
+               target="_blank" rel="noopener">AI-Generated Proposal</a>
+            <a href="https://docs.google.com/document/d/17fU45CRTYG2bzQATeK4tvFa85eoEUMFw/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true"
+               target="_blank" rel="noopener">Comparative Analysis</a>
+            <a href="https://docs.google.com/document/d/1p7qRosxGIO_uHlX-ovZG7mBwMUpKe0o0/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true"
+               target="_blank" rel="noopener">Proposal Development Report</a>
+          </p>
+        </div>
+      </details>
+
+      <!-- Building an AI-Dashboard -->
+      <details class="card project-card">
+        <summary>Building an AI-Dashboard</summary>
+        <div class="project-body">
+          <p>
+            Creating an automated AI-enhanced dashboard that generates summary
+            reports on work orders. The system enriches internal data with external
+            sources such as weather and automatically delivers insights to users.
+          </p>
+          <p class="project-links">
+            <a href="https://docs.google.com/spreadsheets/d/1nq46KpDaU6BloRY9lWIT2k7_doTFNswwteMvWlJVy6A/edit?gid=2015173955#gid=2015173955"
+               target="_blank" rel="noopener">Dashboard</a>
+          </p>
+        </div>
+      </details>
+
+
+
+      <!-- Final Project -->
+      <details class="card project-card">
+        <summary>Final Project</summary>
+        <div class="project-body">
+          <p>
+            A research-based project assessing how AI is adopted and implemented
+            by real construction companies. Through interviews and secondary research,
+            the project reveals industry challenges, opportunities, and organizational
+            perspectives on AI transformation.
+          </p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- WEEKLY ARTICLES -->
+<section class="section alt" id="weekly">
+  <div class="shell">
+    <p class="eyebrow">WEEKLY ARTICLES</p>
+    <h2>Weekly article summaries (Weeks 1–10)</h2>
+    <p class="section-lead">
+      Each week I selected an article related to AI, society, or the construction industry
+      and created a short summary, a presentation, and an interactive component.
+    </p>
+
+    <div class="weekly-columns">
+      <!-- LEFT COLUMN: WEEKS 1–5 -->
+      <div class="weekly-col">
+
+        <!-- WEEK 1 -->
+        <details class="card week-card">
+          <summary>Week 1</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> How Can Teams Benefit From AI Team Members? Exploring the Effect of Generative AI on Decision-Making Processes and Decision Quality in Team–AI Collaboration.</p>
+            <p><strong>Source:</strong>
+              <a href="https://psycnet.apa.org/record/2026-25600-001" target="_blank" rel="noopener">
+                https://psycnet.apa.org/record/2026-25600-001
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1UakPpJGjIpF91MDrrFuvyhhAZPMv0gIC/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1PLRn2B2WMb4TBz8EGh4veTgiTz7Ns7Lk/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/19oahVnDHiFSkKWX-7tUIZETnvEldSScL/view?usp=sharing" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 2 -->
+        <details class="card week-card">
+          <summary>Week 2</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Artificial General Intelligence: Advancements, Challenges, and Future Directions in AGI Research.</p>
+            <p><strong>Source:</strong>
+              <a href="https://ieeexplore.ieee.org/abstract/document/11096544" target="_blank" rel="noopener">
+                https://ieeexplore.ieee.org/abstract/document/11096544
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1WtQBZUQJ-wlE1bWNCfoZ8IrxIwwEcfKe/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1uKD4YzPDthLKBDPMWLJACQCOiaM92FJu/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1LMw6nmWb9otlWgY79oDrTcvWqsdxNCwp/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 3 -->
+        <details class="card week-card">
+          <summary>Week 3</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Machine Intelligence, Artificial General Intelligence, Super-Intelligence, and Human Dignity.</p>
+            <p><strong>Source:</strong>
+              <a href="https://www.mdpi.com/2077-1444/16/8/975" target="_blank" rel="noopener">
+                https://www.mdpi.com/2077-1444/16/8/975
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1-GNzUm4vh3N7jFpoOVLYZn9JJyVVeGnd/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1K0dI84g1zBB2POKeY3om7bdrieTYOn5h/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1_rQ3F8IRXtWpKUFWI6i8WzkDDsFKEzW-/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 4 -->
+        <details class="card week-card">
+          <summary>Week 4</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Real-Time Tracking and Analysis in Construction Projects: A RealCONs Framework.</p>
+            <p><strong>Source:</strong>
+              <a href="https://www.sciencedirect.com/science/article/pii/S1474034625004045?utm_source=chatgpt.com" target="_blank" rel="noopener">
+                https://www.sciencedirect.com/science/article/pii/S1474034625004045
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1MqVP3jSKk6e0Cm0MLvOGrOyAI7TQMrFU/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1xUzrtEZrhFISi5lZjBwsY5rGwpacf-S_/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1_p0nMQuvn8eeV84mIUy4Pcf6we9BrRxW/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 5 -->
+        <details class="card week-card">
+          <summary>Week 5</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Enhancing Worker Monitoring and Management on Large-Scale Construction Sites with UAVs and Digital Twin Modeling.</p>
+            <p><strong>Source:</strong>
+              <a href="https://www-sciencedirect-com.ezproxy1.lib.asu.edu/science/article/pii/S0926580525001487" target="_blank" rel="noopener">
+                https://www-sciencedirect-com.ezproxy1.lib.asu.edu/science/article/pii/S0926580525001487
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1uEPk7KXuGTnNfeRq1lJ9ILgtq8Uqo17D/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1iKJVQP9t0VdaVQ9avnh4rUNrXPVwz5l6/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/11odemwo6BSV2ovlHx-jBkSHMNuKVwHc0/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <!-- RIGHT COLUMN: WEEKS 6–10 -->
+      <div class="weekly-col">
+
+        <!-- WEEK 6 -->
+        <details class="card week-card">
+          <summary>Week 6</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> AI in Preconstruction: How the Industry Is Using AI.</p>
+            <p><strong>Source:</strong>
+              <a href="https://slate.ai/ai-preconstruction-software/?utm_source=chatgpt.com" target="_blank" rel="noopener">
+                https://slate.ai/ai-preconstruction-software
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1OqnR8S7TYebNzoFjLS2P8sV94rcgxNtC/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/10FNdevK_7FTLFuD1RVseCLeIGUg3vM-i/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1ThygyagoUBzRIisjYR82fPTy0Npls4nc/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 7 -->
+        <details class="card week-card">
+          <summary>Week 7</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Artificial Intelligence Applications for Proactive Dispute Management in the Construction Industry: A Systematic Literature Review.</p>
+            <p><strong>Source:</strong>
+              <a href="https://researchers.westernsydney.edu.au/en/publications/artificial-intelligence-applications-for-proactive-dispute-manage/" target="_blank" rel="noopener">
+                https://researchers.westernsydney.edu.au/.../proactive-dispute-management
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1fdTW8L4qQIcOBArWVZ6EB-bFrDsJzs8a/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1a6J9WHlgkxaqiiX1JszeTRZOXjNHcz8O/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1WHxQ6mPtHcktckHBoXfSTDepw6rrNarn/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 8 -->
+        <details class="card week-card">
+          <summary>Week 8</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> Ilya Sutskever — U of T Honorary Degree Recipient.</p>
+            <p><strong>Source:</strong>
+              <a href="https://www.youtube.com/watch?v=LRqNLcejnOE" target="_blank" rel="noopener">
+                https://www.youtube.com/watch?v=LRqNLcejnOE
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/19tBjJyPKYM3WS-Bmi3D1btnGDygA1FaW/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/145-ip1gaetiz3g1920N7iTXRJRH0sCdV/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1T6R7SmeH5Vi1Se63tApMc5NvXfSMaym1/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 9 -->
+        <details class="card week-card">
+          <summary>Week 9</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> AI in Construction Project Management Education: Insights from the “AI for Construction Project Management” Summer School.</p>
+            <p><strong>Source:</strong>
+              <a href="https://docs.lib.purdue.edu/cib-conferences/vol1/iss1/321/" target="_blank" rel="noopener">
+                https://docs.lib.purdue.edu/cib-conferences/vol1/iss1/321/
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1LqHK0tk0YRa3F3iRFb07kOKhJOj4KrAh/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/1kO1J2XQmRXqFw7e2US3fI1sm2r6paFES/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1_6URNLAyJoMMGZImwrHJj3B1-tksDhlC/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+        <!-- WEEK 10 -->
+        <details class="card week-card">
+          <summary>Week 10</summary>
+          <div class="week-body">
+            <p><strong>Topic:</strong> AI-Driven Value Management in Construction: A Theoretically Grounded Framework with Empirical Validation.</p>
+            <p><strong>Source:</strong>
+              <a href="https://link.springer.com/article/10.1007/s43995-025-00203-3" target="_blank" rel="noopener">
+                https://link.springer.com/article/10.1007/s43995-025-00203-3
+              </a>
+            </p>
+            <p class="card-links">
+              <a href="https://docs.google.com/document/d/1uyMM3P1LYUcxM9ltMjz9n-jEhumKALDL/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Summary</a>
+              <a href="https://docs.google.com/presentation/d/14v00oliZZUm6qF0hThRO-X84lUKTiN84/edit?usp=drive_link&ouid=112422598094118408598&rtpof=true&sd=true" target="_blank" rel="noopener">Presentation</a>
+              <a href="https://drive.google.com/file/d/1_UJq33A044WVsO-hOOLKK43ZFM_a64IR/view?usp=drive_link" target="_blank" rel="noopener">Interactive component</a>
+            </p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- BOOK REVIEW -->
+    <section class="section" id="book">
+      <div class="shell split-grid">
+        <div>
+          <p class="eyebrow">BOOK REVIEW</p>
+          <h2>Book Review</h2>
+          <p class="section-lead">
+            Critical review prepared for the AI in Construction course, focused on what leaders and teams
+            can realistically apply on real projects.
+          </p>
+          <p>
+            "Co Intelligence: Living and Working with AI" book by Ethan Mollick explains AI in a way that is accessible, practical, and deeply connected to everyday work. The book helped me understand not just how AI tools function, but how they change collaboration, creativity, and decision-making — topics that directly influence modern construction workflows. It felt like the perfect choice for learning how to integrate AI into real project teams. 
+          </p>
+          <p>
+            <strong>Deliverables:</strong><br>
+            <a href="#" target="_blank" rel="noopener">Book review PDF (add link)</a><br>
+            <a href="#" target="_blank" rel="noopener">Presentation (add link)</a>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Key insights</h3>
+          <ul class="bullets">
+            <li>Insight 1 – how it changes the way we think about AI in projects.</li>
+            <li>Insight 2 – lessons for PMs, supers, or estimators.</li>
+            <li>Insight 3 – risks, limitations, or ethical questions to keep in mind.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <div class="shell split-grid contact-grid">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h2>Let’s connect</h2>
+          <p>
+            I’d be happy to discuss anything related to AI in construction, potential collaborations, 
+        professional opportunities, or any projects you are currently developing. 
+        Feel free to reach out. I’m always open to new connections and teamwork.
+          </p>
+          <p><strong>Email:</strong> <a href="mailto:tashibaevadarina@gmail.com">tashibaevadarina@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/darina-kabytayeva" target="_blank">www.linkedin.com/in/darina-kabytayeva</a>
+        </div>
+
+        <form class="card contact-form" onsubmit="event.preventDefault(); alert('Thanks, I will get back to you!')">
+          <h3>Send a message</h3>
+          <label>
+            <span>Name</span>
+            <input type="text" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea rows="4" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>© <span id="year"></span> Darina Kabytayeva</span>
+      <span class="footer-note">AI in Construction · ASU</span>
+    </div>
+  </footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // mobile nav toggle
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".main-nav");
+
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
+      // close nav on link click (mobile)
+      document.querySelectorAll(".main-nav a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
+    // footer year
+    const y = document.getElementById("year");
+    if (y) y.textContent = new Date().getFullYear();
+
+    // ABOUT – accordion for Education & Professional Experience
+    const aboutButtons = document.querySelectorAll(".about-accordion-btn");
+
+    aboutButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const content = btn.nextElementSibling; // block right under button
+        const group = btn.closest(".about-row-content");
+
+        if (!content || !group) return;
+
+        // Close other items in the same group (Education or Professional Experience)
+        group
+          .querySelectorAll(".about-accordion-content")
+          .forEach((box) => {
+            if (box !== content) {
+              box.style.display = "none";
+            }
+          });
+
+        // Toggle selected content
+        if (content.style.display === "block") {
+          content.style.display = "none";
+        } else {
+          content.style.display = "block";
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>

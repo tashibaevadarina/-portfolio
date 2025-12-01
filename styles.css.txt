@@ -1,0 +1,1038 @@
+/* =========================
+   Base styles & variables
+   ========================= */
+
+:root {
+  /* Dark green background palette (like screenshot) */
+  --bg: #2f3a2e;          /* main background */
+  --bg-alt: #313d31;      /* slightly lighter for alt sections */
+  --card: #354235;
+  --card-alt: #3a493a;
+
+  /* Light text only */
+  --text-main: #f1f3f0;   /* almost white */
+  --text-muted: #d7d9d5;  /* soft light grey */
+
+  /* Neutral light accent (no yellow) */
+  --accent: #e7e9e5;
+  --accent-soft: rgba(231, 233, 229, 0.12);
+
+  /* Borders & shadows */
+  --border-soft: rgba(255, 255, 255, 0.08);
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.45);
+
+  /* Radii */
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Arial, sans-serif;
+  background: radial-gradient(
+      circle at top left,
+      #465443 0%,
+      #394636 45%,
+      #2e3a2d 100%
+    );
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+
+/* Container */
+
+.shell {
+  width: min(1120px, 92vw);
+  margin-inline: auto;
+}
+
+/* Links */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.18s ease, opacity 0.18s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  margin: 0 0 0.6rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 3vw + 1.2rem, 3.6rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 2.1vw + 1rem, 2.4rem);
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+/* Eyebrow text / section label */
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 0.6rem;
+}
+
+/* Section layout */
+
+.section {
+  padding: 3.5rem 0;
+}
+
+.section.alt {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.08),
+    rgba(0, 0, 0, 0.35)
+  );
+}
+
+.section-lead {
+  color: var(--text-muted);
+  max-width: 48rem;
+  margin-top: 0.3rem;
+}
+
+/* =========================
+   Top navigation
+   ========================= */
+
+.topbar {
+  background-color: #2f3a32;
+  padding: 0.5rem 0;   /* уменьшили высоту на 50% */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+
+/* Larger logo text */
+.logo {
+  font-size: 1.4rem;   /* increase as needed */
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap; /* prevents wrapping */
+}
+
+/* Navigation stays in one row */
+.main-nav {
+  display: flex;
+  gap: 1.6rem;         /* reduce gap to avoid wrapping */
+  align-items: center;
+  white-space: nowrap; /* prevent text wrapping */
+}
+
+.main-nav a {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Ensure topbar elements don't wrap */
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: nowrap;   /* absolutely stops wrapping */
+}
+
+
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.35rem;
+  width: 0;
+  height: 2px;
+  background: #ffffff; /* white underline on hover */
+  transition: width 0.18s ease;
+}
+
+.main-nav a:hover {
+  color: var(--text-main);
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+/* Top CTA button */
+
+.top-cta {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.6rem 1.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-main);
+  white-space: nowrap;
+}
+
+.top-cta:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Mobile nav toggle */
+
+.nav-toggle {
+  display: none;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  padding: 0.35rem 0.65rem;
+  font-size: 1.05rem;
+  background: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+/* =========================
+   Hero section
+   ========================= */
+
+.hero {
+  padding: 4rem 0 3.5rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-text p {
+  margin-top: 0;
+}
+
+.hero-lead {
+  color: var(--text-muted);
+  margin-top: 0.8rem;
+  max-width: 34rem;
+}
+
+/* Hero actions (buttons) */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.8rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-main);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.btn.ghost {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.btn.ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Hero image */
+
+.hero-media {
+  position: relative;
+  justify-self: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+.hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: var(--shadow-soft);
+}
+
+/* =========================
+   Generic cards & layouts
+   ========================= */
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-soft);
+  padding: 1.3rem 1.5rem;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.42);
+}
+
+.card + .card {
+  margin-top: 1.2rem;
+}
+
+.bullets {
+  padding-left: 1.1rem;
+  margin: 0.4rem 0 0;
+}
+
+.bullets li {
+  margin-bottom: 0.35rem;
+}
+
+/* Split grid used in About, Book Review, Contact */
+
+.split-grid {
+  display: grid;
+  gap: 2.2rem;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+/* Projects cards */
+
+.cards-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+
+.cards-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+  margin-top: 1.6rem;
+}
+
+.extra-gap {
+  margin-top: 2.4rem;
+}
+
+.card-links a {
+  display: inline-block;
+  margin-right: 0.9rem;
+  font-size: 0.86rem;
+}
+
+/* =========================
+   Weekly section – 2 columns
+   ========================= */
+
+.weekly-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2.2rem;
+}
+
+.weekly-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* Accordion cards */
+
+.week-card {
+  padding: 0;
+  background: var(--card-alt);
+}
+
+.week-card > summary {
+  list-style: none;
+  padding: 0.85rem 1.3rem;
+  font-weight: 700;
+  font-family: "Playfair Display", Georgia, serif;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-lg);
+  position: relative;
+  transition: background 0.18s ease, transform 0.12s ease;
+}
+
+.week-card[open] > summary {
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.week-card > summary::after {
+  content: "▾";
+  position: absolute;
+  right: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.week-card[open] > summary::after {
+  content: "▴";
+}
+
+.week-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.week-card > summary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Inner body */
+
+.week-body {
+  padding: 0.9rem 1.3rem 1.2rem;
+  border-top: 1px solid var(--border-soft);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.week-body p {
+  margin: 0 0 0.45rem;
+}
+
+/* Hover effect for links inside weekly */
+
+#weekly .week-body a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+#weekly .week-body a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* =========================
+   Contact form
+   ========================= */
+
+.contact-grid {
+  align-items: flex-start;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.contact-form span {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.25rem;
+  color: var(--text-muted);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--text-main);
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 1px solid var(--accent);
+  box-shadow: 0 0 0 1px rgba(231, 233, 229, 0.5);
+}
+
+/* =========================
+   Footer
+   ========================= */
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.4rem 0 2rem;
+  background: rgba(12, 18, 12, 0.96);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.footer-note {
+  opacity: 0.9;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 2.2rem;
+  }
+
+  .cards-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  /* Nav collapses */
+  .nav-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    position: absolute;
+    inset-inline: auto 4vw;
+    top: 56px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 0.75rem 1rem;
+    border-radius: 14px;
+    background: rgba(16, 22, 16, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display: none;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-media {
+    order: -1;
+  }
+
+  .split-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cards-3,
+  .cards-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .weekly-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 3.2rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .top-cta {
+    display: none; /* saves space on very small screens */
+  }
+}
+
+
+/* Projects accordion layout */
+/* AI in Construction Projects grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr)); /* three equal columns on desktop */
+  gap: 1.8rem;
+  align-items: stretch; /* all cards same row height */
+}
+
+/* responsive columns for projects */
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* project cards: same visual height and shadow */
+.project-card {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  height: 100%;              /* card fills grid row */
+}
+.project-card[open] {
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.5);
+}
+
+
+/* project header button: same height for all cards */
+.project-card > summary {
+  list-style: none;
+  padding: 0.9rem 1.2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;          /* enough for the longest title in two lines */
+  cursor: pointer;
+}
+
+/* remove default marker */
+.project-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* hover underline for project titles */
+.project-card > summary:hover {
+  text-decoration: underline;
+}
+
+
+/* Inner content */
+.project-body {
+  padding: 0.8rem 1.2rem 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.9rem;
+}
+
+.project-links {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+}
+
+/* Global link hover underline (text links) */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Keep buttons clean (no underline) */
+.btn,
+.btn:hover,
+.top-cta,
+.top-cta:hover {
+  text-decoration: none;
+}
+
+/* Explicit hover for top navigation */
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* Project cards: uniform summary button height */
+.project-card > summary {
+  list-style: none;
+  padding: 1rem 1.2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px; /* sets equal button height */
+  cursor: pointer;
+}
+
+/* Remove default triangle */
+.project-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Hover effect for project titles */
+.project-card > summary:hover {
+  text-decoration: underline;
+}
+
+/* Fix vertical alignment of project cards in grid */
+.projects-grid .project-card {
+  margin-top: 0;
+}
+
+/* About – education & experience rows */
+.about-rows {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about-row {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.about-row-label h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f7f7f7;
+}
+
+/* Accordion buttons in About */
+.about-row-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-accordion-btn {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: none;
+  text-align: left;
+  color: #f5f5f5;
+  font-weight: 600;
+  font-size: 0.98rem;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.about-accordion-btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  text-decoration: underline;
+  transform: translateY(-1px);
+}
+
+.about-accordion-content {
+  display: none;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px 20px 12px;
+  border-radius: 0 0 10px 10px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
+  font-size: 0.95rem;
+}
+
+.about-accordion-content ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.about-accordion-content li {
+  margin-bottom: 6px;
+}
+
+/* Education – no bullets */
+.about-accordion-content.no-bullets {
+  padding-left: 20px;
+}
+
+.about-accordion-content.no-bullets ul,
+.about-accordion-content.no-bullets li {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .about-row {
+    grid-template-columns: 1fr;
+  }
+
+  .about-row-label h3 {
+    margin-bottom: 4px;
+  }
+}
+
+.about-row h3 {
+  text-transform: uppercase;
+}
+
+
+/* WORKS – main page card */
+.work-card {
+  margin-top: 2rem;
+  padding: 0;
+  background: var(--card);                  /* тот же фон, что у других card */
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.42); /* как .card */
+}
+
+/* layout inside the card */
+.work-card-inner {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.4rem 1.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* left image */
+.work-image {
+  width: 240px;
+  max-width: 35%;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* right text */
+.work-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.work-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.work-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+.work-excerpt {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 0.9rem;
+}
+
+.work-link {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-bottom: 1px solid transparent;
+  align-self: flex-start;
+}
+
+/* hover underline only for link */
+.work-card-inner:hover .work-link {
+  border-bottom-color: rgba(255, 255, 255, 0.85);
+}
+
+/* mobile: stack image above text */
+@media (max-width: 800px) {
+  .work-card-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .work-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+
+/* Mobile stack */
+@media (max-width: 800px) {
+  .work-card-inner {
+    grid-template-columns: 1fr;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .work-thumb {
+    max-height: 260px;
+  }
+}
+
+/* Works section card on main page */
+.work-card {
+  margin-top: 2rem;
+}
+
+/* Layout inside the card */
+.work-card-inner {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Left image */
+.work-image {
+  width: 240px;
+  max-width: 35%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Right text */
+.work-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.work-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.work-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+.work-excerpt {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 0.9rem;
+}
+
+.work-link {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-bottom: 1px solid transparent;
+  align-self: flex-start;
+}
+
+/* Hover underline on link when hovering card */
+.work-card-inner:hover .work-link {
+  border-bottom-color: rgba(255, 255, 255, 0.85);
+}
+
+/* Mobile: stack image over text */
+@media (max-width: 800px) {
+  .work-card-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .work-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Accordion buttons on project page */
+.project-accordion summary {
+  list-style: none;
+  padding: 0.9rem 1.2rem;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: left;
+  transition: 0.2s ease;
+  margin-top: 1rem;
+}
+
+.project-accordion summary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.project-accordion[open] summary {
+  border-radius: 12px 12px 0 0;
+  background: rgba(255,255,255,0.08);
+}
+
+.project-accordion summary::after {
+  content: "▾";
+  float: right;
+  opacity: 0.7;
+}
+
+.project-accordion[open] summary::after {
+  content: "▴";
+}
+
+.project-accordion-body {
+  padding: 1rem 1.2rem 1.4rem;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  background: rgba(255,255,255,0.04);
+}
+
+
+
+

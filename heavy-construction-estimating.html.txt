@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heavy Construction Estimating — I-10B San Pedro River Bridge Replacement</title>
+
+  <!-- Same fonts and styles as index -->
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="project-page">
+  <!-- Top navigation (same structure as index) -->
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="logo">DARINA KABYTAYEVA</div>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="main-nav">
+        <!-- ведём обратно на главную страницу с нужным разделом -->
+        <a href="index.html#about">About</a>
+        <a href="index.html#works">Works</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#weekly">Weekly Articles</a>
+        <a href="index.html#book">Book Review</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="top-cta" href="index.html#contact">Work with me</a>
+    </div>
+  </header>
+
+  <main class="project-main">
+    <div class="shell project-shell">
+      <p class="eyebrow project-eyebrow">WORKS</p>
+
+      <!-- Centered title -->
+     <h1 class="project-title small-title">
+        Heavy Construction Estimating — I-10B San Pedro River Bridge Replacement
+      </h1>
+
+      <!-- Centered subtitle -->
+      <p class="project-sub">
+        Arizona Department of Transportation · Project No. H845101C
+      </p>
+
+      <!-- Centered, smaller image -->
+      <img
+        src="https://uploads.onecompiler.io/4426haznz/4426h4by9/Screenshot%202025-11-30%20161919.png"
+        alt="I-10B San Pedro River Bridge Replacement"
+        class="project-image-hero"
+      />
+
+      <!-- Main description in a centered column (text aligned left) -->
+      <p>
+        This project focused on developing a complete bid package for the I-10B San Pedro River Bridge Replacement,
+        a real Arizona Department of Transportation (ADOT) project with a programmed budget of $7,100,000.
+        The work involves removing the existing bridge and constructing a new three-span precast, prestressed
+        AASHTO Type VI girder bridge between mileposts 306.3 and 306.7 in Benson, AZ. Additional scope includes
+        guardrail replacement, pavement markings, and other roadway improvements.
+      </p>
+      <p>
+        The contract duration specified by ADOT is 315 calendar days, and the project includes a 7.56% DBE
+        (Disadvantaged Business Enterprise) goal for bidding firms.
+      </p>
+
+      <!-- Accordion 1: My Role & Work Completed -->
+      <details class="project-accordion">
+        <summary>My Role &amp; Work Completed</summary>
+        <div class="project-accordion-body">
+          <p>
+            Throughout the course, I completed all major components of a professional heavy-construction estimate:
+          </p>
+
+          <h3>Pre-Construction &amp; Early Analysis</h3>
+          <ul>
+            <li>Pre-Bid Checklist with scope review, bonding, DBE goal verification, and risk considerations.</li>
+            <li>Identification of key pay items and major cost drivers.</li>
+            <li>Review of ADOT requirements, wage rates, bid forms, and proposal structure.</li>
+          </ul>
+
+          <h3>Quantity Takeoffs</h3>
+          <p>Takeoff quantities for:</p>
+          <ul>
+            <li>Bridge abutments.</li>
+            <li>Piers.</li>
+            <li>Substructure components.</li>
+            <li>Concrete volumes.</li>
+            <li>Additional roadway and sitework items.</li>
+          </ul>
+
+          <h3>Cost Estimating</h3>
+          <ul>
+            <li>Direct Cost Estimate for 3,500 PSI Structural Concrete.</li>
+            <li>Direct Cost Estimate for Bridge Substructure.</li>
+            <li>Creation of cost breakdowns for materials, labor, equipment, and production rates.</li>
+            <li>Supplier &amp; subcontractor quote comparison and selection.</li>
+          </ul>
+
+          <h3>Risk, Schedule &amp; Proposal</h3>
+          <ul>
+            <li>Development of the Risk Register.</li>
+            <li>Structuring the Pay Item &amp; Proposal Register in ADOT format.</li>
+            <li>Creating the Bid Schedule and aligning it with project timelines.</li>
+            <li>Preparing the complete Standard Proposal, integrating all project components.</li>
+          </ul>
+
+          <p>
+            At the end of the course, our team participated in a competitive bid simulation, submitting the full proposal
+            package just as a real contractor would during a DOT letting.
+          </p>
+        </div>
+      </details>
+
+      <!-- Accordion 2: Deliverables -->
+      <details class="project-accordion">
+        <summary>Deliverables</summary>
+        <div class="project-accordion-body">
+          <ul class="deliverables-list">
+            <li>
+              Estimate Summary —
+              <a
+                href="https://drive.google.com/file/d/1V9wFbw0aJT_5l8LeWW__7y7zc5OORXh6/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+            <li>
+              Standard Proposal —
+              <a
+                href="https://drive.google.com/file/d/1JPgiIfY_Lb3TsM6xgVwz_GaNXBYboIWS/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+            <li>
+              Supplier/Subcontractor Quote Analysis —
+              <a
+                href="https://drive.google.com/file/d/1ufwfWV6TyFxiQLvrPvAIAKmtSSDsCZtc/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+            <li>
+              Pay Item &amp; Proposal Register —
+              <a
+                href="https://drive.google.com/file/d/1Whu5IT00R5xUsTcYqxIxfNNuIZgVZNWa/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+            <li>
+              Risk Register —
+              <a
+                href="https://drive.google.com/file/d/1fqwzTBmgmYz5jauOtnhXYapSgE8_Bmzc/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+            <li>
+              Bid Schedule —
+              <a
+                href="https://drive.google.com/file/d/13CkOVDBcP0-RoACd2RLJ0w1F7nTGOTnp/view?usp=drive_link"
+                target="_blank" rel="noopener"
+              >
+                open PDF
+              </a>
+            </li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>© <span id="year"></span> Darina Kabytayeva</span>
+      <span class="footer-note">AI in Construction · ASU</span>
+    </div>
+  </footer>
+
+  <!-- Same JS as на главной (навигация + год + аккордеон About; здесь всё безопасно) -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // mobile nav toggle
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector(".main-nav");
+
+      if (toggle && nav) {
+        toggle.addEventListener("click", () => {
+          const open = nav.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+
+        document.querySelectorAll(".main-nav a").forEach((link) => {
+          link.addEventListener("click", () => {
+            nav.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // footer year
+      const y = document.getElementById("year");
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
